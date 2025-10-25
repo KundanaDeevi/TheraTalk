@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: 216 83% 95%; /* #E8F0FE - Soft, desaturated light blue */
+    --foreground: 222 47% 11%; /* #0F172A - Dark Slate for text */
+
+    --card: 216 83% 97%; /* Slightly lighter/distinct from background */
+    --card-foreground: 222 47% 11%;
+
+    --popover: 216 83% 97%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 213 49% 65%; /* #79A0D1 - Calming blue */
+    --primary-foreground: 213 50% 15%; /* Darker blue for contrast on primary */
+
+    --secondary: 117 19% 60%; /* #84B082 - Gentle green */
+    --secondary-foreground: 117 25% 15%; /* Dark green for contrast on secondary */
+
+    --muted: 216 60% 90%; /* Muted variant of background */
+    --muted-foreground: 216 30% 50%; /* Muted text color */
+
+    --accent: 213 49% 65%; /* Using primary blue as accent too, or a slightly different shade if needed */
+    --accent-foreground: 213 50% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 216 50% 88%; /* Border color */
+    --input: 216 50% 92%; /* Input background */
+    --ring: 213 49% 55%; /* Ring color - slightly darker than primary */
+
+    --chart-1: 213 49% 65%; /* Calming blue */
+    --chart-2: 117 19% 60%; /* Gentle green */
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+
+    /* Sidebar specific theme */
+    --sidebar-background: 216 60% 92%; /* Slightly different from main background for distinction */
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 213 49% 65%; /* Calming blue */
+    --sidebar-primary-foreground: 213 50% 15%;
+    --sidebar-accent: 117 19% 60%; /* Gentle green */
+    --sidebar-accent-foreground: 117 25% 15%;
+    --sidebar-border: 216 50% 85%;
+    --sidebar-ring: 213 49% 55%;
+  }
+
+  .dark {
+    --background: 222 47% 11%; /* Dark Slate */
+    --foreground: 216 83% 95%; /* Light Blue */
+
+    --card: 222 47% 15%;
+    --card-foreground: 216 83% 95%;
+
+    --popover: 222 47% 15%;
+    --popover-foreground: 216 83% 95%;
+
+    --primary: 213 49% 65%; /* Calming blue */
+    --primary-foreground: 213 50% 15%; /* Darker blue for contrast */
+
+    --secondary: 117 19% 60%; /* Gentle green */
+    --secondary-foreground: 117 25% 15%; /* Dark green for contrast */
+
+    --muted: 222 47% 20%;
+    --muted-foreground: 216 50% 70%;
+
+    --accent: 213 49% 65%;
+    --accent-foreground: 213 50% 15%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 222 47% 25%;
+    --input: 222 47% 20%;
+    --ring: 213 49% 55%;
+    
+    --chart-1: 213 49% 65%;
+    --chart-2: 117 19% 60%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+
+    /* Sidebar specific theme for dark mode */
+    --sidebar-background: 222 47% 13%; /* Darker version of card background */
+    --sidebar-foreground: 216 83% 95%;
+    --sidebar-primary: 213 49% 65%;
+    --sidebar-primary-foreground: 213 50% 15%;
+    --sidebar-accent: 117 19% 60%;
+    --sidebar-accent-foreground: 117 25% 15%;
+    --sidebar-border: 222 47% 22%;
+    --sidebar-ring: 213 49% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
